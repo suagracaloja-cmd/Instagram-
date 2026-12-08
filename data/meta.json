@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "startedAt": "2026-12-07T22:59:52.304Z",
-    "finishedAt": "2026-12-07T22:59:52.450Z",
-    "date": "2026-12-07",
+    "startedAt": "2026-12-08T21:26:49.074Z",
+    "finishedAt": "2026-12-08T21:26:49.438Z",
+    "date": "2026-12-08",
     "status": "failed",
     "profiles": [
       {
@@ -15,6 +15,21 @@
     ]
   },
   "runs": [
+    {
+      "startedAt": "2026-12-08T21:26:49.074Z",
+      "finishedAt": "2026-12-08T21:26:49.438Z",
+      "date": "2026-12-08",
+      "status": "failed",
+      "profiles": [
+        {
+          "handle": "salute.ia",
+          "status": "error",
+          "error": "A Apify recusou o token (HTTP 401): o valor salvo em APIFY_TOKEN não é um token válido. Copie de novo o \"Personal API token\" em console.apify.com/settings/integrations (sem aspas nem espaços) e atualize o secret APIFY_TOKEN no GitHub.",
+          "posts": 0,
+          "newFlags": 0
+        }
+      ]
+    },
     {
       "startedAt": "2026-12-07T22:59:52.304Z",
       "finishedAt": "2026-12-07T22:59:52.450Z",
